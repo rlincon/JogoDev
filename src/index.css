@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", system-ui, monospace;
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-bounce-subtle: bounce-subtle 2s ease-in-out infinite;
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Custom styles for Duolingo-like elements */
+body {
+  font-family: var(--font-sans);
+  background-color: #f9fafb;
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+/* Duolingo style 3D buttons */
+.btn-3d {
+  position: relative;
+  transition: all 0.1s ease;
+  cursor: pointer;
+}
+
+.btn-3d:active {
+  transform: translateY(4px);
+}
+
+.btn-3d-green {
+  background-color: #58cc02;
+  border-bottom: 4px solid #46a302;
+  color: #ffffff;
+}
+.btn-3d-green:hover {
+  background-color: #61e002;
+}
+.btn-3d-green:active {
+  border-bottom-width: 0px;
+  margin-bottom: 4px;
+}
+
+.btn-3d-blue {
+  background-color: #1cb0f6;
+  border-bottom: 4px solid #1899d6;
+  color: #ffffff;
+}
+.btn-3d-blue:hover {
+  background-color: #24bffd;
+}
+.btn-3d-blue:active {
+  border-bottom-width: 0px;
+  margin-bottom: 4px;
+}
+
+.btn-3d-gray {
+  background-color: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-bottom: 4px solid #e5e7eb;
+  color: #4b5563;
+}
+.btn-3d-gray:hover {
+  background-color: #f3f4f6;
+}
+.btn-3d-gray:active {
+  border-bottom-width: 2px;
+  margin-bottom: 2px;
+}
+
+/* Scrollbar styles for code */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}

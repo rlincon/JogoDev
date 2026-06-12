@@ -1,0 +1,6 @@
+{
+  "name": "Backend Dev Academy",
+  "description": "Learn backend development, Node.js, Express, and databases in a gamified way with interactive lessons, coding challenges, and AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
